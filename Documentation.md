@@ -4,9 +4,10 @@
 
 Planck constant in eV.s
 
-** cur_nu **
+**cur_nu**
 
 Central frequency of the infrared (IR) field in Hz.
+
 HEV*cur_nu = energy of an IR photon.
 
 **energy_vect**
