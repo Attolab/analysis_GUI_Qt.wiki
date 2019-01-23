@@ -1,6 +1,15 @@
 # Variables
 
-**cts.energy_vect**
+**HEV**
+
+Planck constant in eV.s
+
+** cur_nu **
+
+Central frequency of the infrared (IR) field in Hz.
+HEV*cur_nu = energy of an IR photon.
+
+**energy_vect**
 
 energy axis in eV. It starts at elow and stops at ehigh.
 
