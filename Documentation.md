@@ -1,3 +1,15 @@
+# Introduction
+This program is a graphical user interface (GUI) to perform a quick analyse of a RABBIT trace.
+
+# Input
+Each scan should be saved in a folder containing one file per delay.
+
+The naming of the files should be:
+
+ScanFile0001.txt for the first delay
+
+ScanFile0002.txt for the second one, and so on…
+
 # Variables
 Those variables are defined in _glob\_var.py_
 
