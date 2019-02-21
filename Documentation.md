@@ -39,6 +39,11 @@ Click _Set threshold_ and in the top window. A black horizontal line should appe
 
 ![](http://i68.tinypic.com/1zxpqpg.png)
 
+The program will try to find some local maxima above the threshold you fixed by the black line. The red circles give those local maxima. They will define the positions of the harmonics.
+
+Click _Add peak_ if you want to manually add a position of an harmonic.
+
+It is rather recommanded to use a spectrum with low sidebands (SB) to perform this calibration step. But if you have a spectrum with high sidebands you can click _With sidebands_ and have a red circle for each harmonics and SB. 
 
 # Variables
 Those variables are defined in _glob\_var.py_
