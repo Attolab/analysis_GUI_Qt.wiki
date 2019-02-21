@@ -27,6 +27,8 @@ There are two tabs
 * First tab _Energy Calibration_ is used to calibrate the conversion between the time of flight (TOF) and the energy of the electrons.
 * Second tab _RABBIT_ performs the analysis
 
+## Energy calibration
+
 Start with _Energy Calibration_ and check in the right column that the entered parameters correspond to your experimental conditions. In particular : _TOF length_, _Ret. pot._ if you used a retarding potential, _lambda_ the central wavelength of the IR field, the gas used, and _1st harm._ the first harmonic considered.
 
 Click on _Load data_ and go to your data folder. Select an arbitrary file and click _Open_. You should now see your oscilloscope spectrum in the top window.
@@ -48,6 +50,12 @@ It is rather recommanded to use a spectrum with low sidebands (SB) to perform th
 Once it is done click _TOF to energy_. In the bottom window you will get your signal in an **energy** axis. Check that the first peak corresponds to the energy of the first harmonic you considered (e.g. H13 should be around 20 eV).
 
 ![](http://i68.tinypic.com/2hicdp4.png)
+
+Click _Export calib_ and save your calibration file in your data folder.
+
+This calibration procedure has to be performed only once per RABBIT trace since you will be able to load directly the calibration file at the beginning of the next step.
+
+## RABBIT
 
 
 
