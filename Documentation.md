@@ -57,7 +57,9 @@ This calibration procedure has to be performed only once per RABBIT trace since 
 
 ## RABBIT
 
+Click _RABBIT_ tab.
 
+Check that _scan steps_ corresponds to the step size of your delay stage. It is taken into account that the light is reflected back and forth on the mirror. So the delay step is given by 2/c * _scan step_.  
 
 # Variables
 Those variables are defined in _glob\_var.py_
