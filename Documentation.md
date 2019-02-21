@@ -1,5 +1,5 @@
 # Introduction
-This program is a graphical user interface (GUI) to perform a quick analyse of a RABBIT trace.
+This program is a graphical user interface (GUI) to perform a quick analysis of a RABBIT trace.
 
 # Input
 Each scan should be saved in a folder containing one file per delay.
