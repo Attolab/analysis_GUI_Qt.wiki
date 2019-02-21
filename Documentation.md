@@ -10,6 +10,11 @@ ScanFile0001.txt for the first delay
 
 ScanFile0002.txt for the second one, and so on…
 
+
+Each file should contain the spectrum registered by the oscilloscope at a given delay. In the first column the time axis (from the time of flight spectrometer, giving the energy axis), in the second column the signal strength (voltage). Points and coma should be supported.
+
+![](http://i63.tinypic.com/2rwoje1.png)
+
 # Variables
 Those variables are defined in _glob\_var.py_
 
