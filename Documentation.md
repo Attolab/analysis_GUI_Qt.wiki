@@ -59,7 +59,18 @@ This calibration procedure has to be performed only once per RABBIT trace since 
 
 Click _RABBIT_ tab.
 
-Check that _scan steps_ corresponds to the step size of your delay stage. It is taken into account that the light is reflected back and forth on the mirror. So the delay step is given by 2/c * _scan step_.  
+Check that _scan steps_ corresponds to the step size of your delay stage. Note that it is taken into account that the light is reflected back and forth on the mirror. So the delay step is given by 2/c * _scan step_.
+
+Click _calib_ and select the calibration file that has been generated in the last step.
+
+Click _data_ and select any other file.
+
+Now in the main window you should see the RABBIT trace. If you want to perform signal treatment click _smooth_, _normalize_.
+
+Give the number of sidebands that you want to consider and click _select bands_. A new window appears, click _theory_. The white vertical lines represent the energy bands attributed to each sideband. By default the signal will be integrated over each band.
+
+![](http://i65.tinypic.com/nz378m.png)
+
 
 # Variables
 Those variables are defined in _glob\_var.py_
