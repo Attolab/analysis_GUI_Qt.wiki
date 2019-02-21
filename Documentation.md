@@ -76,6 +76,13 @@ The bottom right window displays the Fourier transform of each sidebands.
 
 ![](http://i63.tinypic.com/2qlu4xl.png)
 
+In the _Plot_ box click _SB vs delay_ if you want to get the signal of each sideband depending on the delay, and the corresponding fit.
+
+![](http://i68.tinypic.com/dow41l.png)
+
+Click _Pulse in time_ if you want to get the temporal reconstruction of the attosecond pulse train.
+
+![](http://i68.tinypic.com/ayob5f.png)
 
 # Variables
 Those variables are defined in _glob\_var.py_
