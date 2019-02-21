@@ -1,27 +1,22 @@
 # Variables
+Those variables are defined in _glob\_var.py_
 
-**HEV**
+* **HEV** _Planck constant in eV.s_
+* **cur_nu** Central frequency of the infrared (IR) field in Hz
 
-Planck constant in eV.s
 
-**cur_nu**
+**HEV** * **cur_nu** = energy of an IR photon in eV
 
-Central frequency of the infrared (IR) field in Hz.
+***
 
-HEV*cur_nu = energy of an IR photon in eV.
-
-**delay_vect**
-
-delay axis in femtoseconds (fs).
-
-**energy_vect**
-
-energy axis in eV. It starts at elow and stops at ehigh.
-
-[ 18.59762961  18.60762961  18.61762961 ...,  80.56762961  80.57762961
+* **delay_vect** _delay axis in femtoseconds (fs)_
+* **energy_vect** _energy axis in eV. It starts at_ **elow** _and stops at_ **ehigh**. [ 18.59762961  18.60762961  18.61762961 ...,  80.56762961  80.57762961
   80.58762961]
 
+* **rabbit_mat** _rabbit_mat[arg_delay, arg_energy] gives the signal at the energy energy_vect[arg_energy] at delay delay_vect[arg_delay]_
 
-**rabbit_mat**
+***
 
-rabbit_mat[arg_delay, arg_energy] gives the signal at the energy energy_vect[arg_energy] at delay delay_vect[arg_delay]
+* **first_harm** _(odd) number of the first harmonic considered (in general 13)_
+* **bandsnb** _number of sidebands selected_
+* **peak_phase** _array storing the phase of each sideband. [phase_SB_14, phase_SB_16, …]. The intensity of the sidebands are fitted with A + B\*cos(2\*omega\*delay + phase_SB)_
