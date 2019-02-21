@@ -43,7 +43,7 @@ The program will try to find some local maxima above the threshold you fixed by 
 
 Click _Add peak_ if you want to manually add a position of an harmonic.
 
-It is rather recommanded to use a spectrum with low sidebands (SB) to perform this calibration step. But if you have a spectrum with high sidebands you can click _With sidebands_ and have a red circle for each harmonics and SB. 
+It is rather recommanded to use a spectrum with low sidebands (SB) to perform this calibration step. But if you have a spectrum with high sidebands you can click _With sidebands_ and have a red circle for each harmonics and SB. It is not needed to get all of them.
 
 # Variables
 Those variables are defined in _glob\_var.py_
