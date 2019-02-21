@@ -32,6 +32,14 @@ Start with _Energy Calibration_ and check in the right column that the entered p
 Click on _Load data_ and go to your data folder. Select an arbitrary file and click _Open_. You should now see your oscilloscope spectrum in the top window.
 
 If the spectrum is upside down your can reverse the ordinate axis by clicking _\*(-1)_ button.
+
+Then click _Remove background_.
+
+Click _Set threshold_ and in the top window. A black horizontal line should appear. Then click _Find peaks_.
+
+![](http://i68.tinypic.com/1zxpqpg.png)
+
+
 # Variables
 Those variables are defined in _glob\_var.py_
 
