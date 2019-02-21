@@ -67,9 +67,14 @@ Click _data_ and select any other file.
 
 Now in the main window you should see the RABBIT trace. If you want to perform signal treatment click _smooth_, _normalize_.
 
-Give the number of sidebands that you want to consider and click _select bands_. A new window appears, click _theory_. The white vertical lines represent the energy bands attributed to each sideband. By default the signal will be integrated over each band.
+Give the number of sidebands that you want to consider and click _select bands_. A new window appears, click _theory_. The white vertical lines represent the energy bands attributed to each sideband. By default the signal will be integrated over each band. Click _Done_.
 
 ![](http://i65.tinypic.com/nz378m.png)
+
+In the _RABBIT_ box click _Normal_. The bottom left window displays the measured phases of the sidebands, which corresponds to the phase difference between two consecutive harmonics : phase_SB_2q = - phase_harm_2q+1 + phase_harm_2q-1.
+The bottom right window displays the Fourier transform of each sidebands.
+
+![](http://i63.tinypic.com/2qlu4xl.png)
 
 
 # Variables
