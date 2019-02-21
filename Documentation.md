@@ -15,6 +15,23 @@ Each file should contain the spectrum registered by the oscilloscope at a given 
 
 ![](http://i63.tinypic.com/2rwoje1.png)
 
+# Basic usage
+
+Once you have run the program you should get this view
+
+![](http://i65.tinypic.com/ve5ht5.png)
+
+The left column contains all the global variables.
+
+There are two tabs
+* First tab _Energy Calibration_ is used to calibrate the conversion between the time of flight (TOF) and the energy of the electrons.
+* Second tab _RABBIT_ performs the analysis
+
+Start with _Energy Calibration_ and check in the right column that the entered parameters correspond to your experimental conditions. In particular : _TOF length_, _Ret. pot._ if you used a retarding potential, _lambda_ the central wavelength of the IR field, the gas used, and _1st harm._ the first harmonic considered.
+
+Click on _Load data_ and go to your data folder. Select an arbitrary file and click _Open_. You should now see your oscilloscope spectrum in the top window.
+
+If the spectrum is upside down your can reverse the ordinate axis by clicking _\*(-1)_ button.
 # Variables
 Those variables are defined in _glob\_var.py_
 
