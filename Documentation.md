@@ -45,6 +45,12 @@ Click _Add peak_ if you want to manually add a position of an harmonic.
 
 It is rather recommanded to use a spectrum with low sidebands (SB) to perform this calibration step. But if you have a spectrum with high sidebands you can click _With sidebands_ and have a red circle for each harmonics and SB. It is not needed to get all of them.
 
+Once it is done click _TOF to energy_. In the bottom window you will get your signal in an **energy** axis. Check that the first peak corresponds to the energy of the first harmonic you considered (e.g. H13 should be around 20 eV).
+
+![](http://i68.tinypic.com/2hicdp4.png)
+
+
+
 # Variables
 Those variables are defined in _glob\_var.py_
 
