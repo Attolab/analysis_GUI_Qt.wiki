@@ -39,7 +39,7 @@ Then click _Remove background_.
 
 Click _Set threshold_ and in the top window. A black horizontal line should appear. Then click _Find peaks_.
 
-![](http://i68.tinypic.com/1zxpqpg.png)
+![](https://i1380.photobucket.com/albums/ah195/quantummmphoto/Capture_3_zpspjm22zxy.png)
 
 The program will try to find some local maxima above the threshold you fixed by the black line. The red circles give those local maxima. They will define the positions of the harmonics.
 
