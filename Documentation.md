@@ -19,7 +19,7 @@ Each file should contain the spectrum registered by the oscilloscope at a given 
 
 Once you have run the program you should get this view
 
-![](http://i65.tinypic.com/ve5ht5.png)
+![](https://i1380.photobucket.com/albums/ah195/quantummmphoto/Capture_2_zpse62q60ey.png)
 
 The left column contains all the global variables.
 
