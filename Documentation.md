@@ -19,7 +19,7 @@ Each file should contain the spectrum registered by the oscilloscope at a given 
 
 Once you have run the program you should get this view
 
-![](https://i1380.photobucket.com/albums/ah195/quantummmphoto/Capture_2_zpse62q60ey.png)
+![](https://i.postimg.cc/52JpBYmt/Capture-2.png)
 
 The left column contains all the global variables.
 
@@ -39,7 +39,7 @@ Then click _Remove background_.
 
 Click _Set threshold_ and in the top window. A black horizontal line should appear. Then click _Find peaks_.
 
-![](https://i1380.photobucket.com/albums/ah195/quantummmphoto/Capture_3_zpspjm22zxy.png)
+![](https://i.postimg.cc/CKq1w1Wj/Capture-3.png)
 
 The program will try to find some local maxima above the threshold you fixed by the black line. The red circles give those local maxima. They will define the positions of the harmonics.
 
@@ -49,7 +49,7 @@ It is rather recommanded to use a spectrum with low sidebands (SB) to perform th
 
 Once it is done click _TOF to energy_. In the bottom window you will get your signal in an **energy** axis. Check that the first peak corresponds to the energy of the first harmonic you considered (e.g. H13 should be around 20 eV).
 
-![](http://i68.tinypic.com/2hicdp4.png)
+![](https://i.postimg.cc/vBvGm6X6/Capture-4.png)
 
 Click _Export calib_ and save your calibration file in your data folder.
 
@@ -69,20 +69,20 @@ Now in the main window you should see the RABBIT trace. If you want to perform s
 
 Give the number of sidebands that you want to consider and click _select bands_. A new window appears, click _theory_. The white vertical lines represent the energy bands attributed to each sideband. By default the signal will be integrated over each band. Click _Done_.
 
-![](http://i65.tinypic.com/nz378m.png)
+![](https://i.postimg.cc/zv341LQN/Capture-5.png)
 
 In the _RABBIT_ box click _Normal_. The bottom left window displays the measured phases of the sidebands, which corresponds to the phase difference between two consecutive harmonics : phase_SB_2q = - phase_harm_2q+1 + phase_harm_2q-1.
 The bottom right window displays the Fourier transform of each sidebands.
 
-![](http://i63.tinypic.com/2qlu4xl.png)
+![](https://i.postimg.cc/Sxc3qbgn/Capture-6.png)
 
 In the _Plot_ box click _SB vs delay_ if you want to get the signal of each sideband depending on the delay, and the corresponding fit.
 
-![](http://i68.tinypic.com/dow41l.png)
+![](https://i.postimg.cc/1t7YMm3j/Capture-7.png)
 
 Click _Pulse in time_ if you want to get the temporal reconstruction of the attosecond pulse train.
 
-![](http://i68.tinypic.com/ayob5f.png)
+![](https://i.postimg.cc/W3z5dBw6/Capture-8.png)
 
 Nice ;)
 
